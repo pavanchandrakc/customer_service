@@ -1,0 +1,52 @@
+---
+brand: PavanTech
+model: Pavan X1
+doc_type: troubleshooting
+title: Pavan X1 Troubleshooting Guide
+---
+
+# Pavan X1 - Comprehensive Troubleshooting Guide
+
+## 1. Battery & Charging Troubleshooting
+
+### Issue: 33W Fast Charging Not Activating
+- Symptom: Phone charges at standard 5W/10W speed and displays "Charging" instead of "33W FastCharge" on the lockscreen.
+- Resolution Steps:
+  1. The 33W FastCharge protocol requires the proprietary PavanTech 33W adapter and the heavy-gauge orange-accented USB-C cable included in the box. Third-party standard chargers will default to 10W-15W USB-PD.
+  2. Inspect the lock screen: If the charging animation shows a single lightning bolt instead of double bolts, re-seat both ends of the cable.
+  3. Ensure the room temperature is below 35°C. The Pavan X1 battery controller throttles charging speed if the phone's internal sensor reads above 40°C.
+  4. Clean the USB-C port using compressed air or an antistatic brush.
+
+### Issue: Overnight Battery Drainage
+- Resolution Steps:
+  1. Disable Always-On Display (AOD) scheduled mode or set it to "Tap to show for 10 seconds" under Settings > Display > Always-On Display. Full-time AOD consumes 8-10% battery overnight.
+  2. Check Settings > Location > Wi-Fi and Bluetooth Scanning and turn both toggles OFF to prevent background beacon scanning.
+  3. If battery health is degraded below 80% (visible in Settings > Battery Health), schedule a genuine battery replacement at a PavanTech center.
+
+## 2. AMOLED Display & Touch Issues
+
+### Issue: Screen Flickering or Green Tint at Low Brightness
+- Resolution Steps:
+  1. The Pavan X1 features a 90Hz AMOLED panel. At low brightness, PWM (Pulse Width Modulation) flicker may be perceptible to sensitive eyes.
+  2. Enable DC Dimming / Anti-Flicker Mode by going to Settings > Display > Advanced > Anti-Flicker.
+  3. Set Refresh Rate to Standard (60Hz) temporarily in Settings > Display > Refresh Rate to test if the flicker is refresh-rate dependent.
+  4. If a permanent green or purple line appears vertically across the panel, this is a hardware gate failure covered under warranty (provided there is no drop damage).
+
+## 3. Thermal Throttling & Temperature Warnings
+- Operating Parameters: Normal load operating temperature is 30°C to 41°C.
+- Throttling Triggers: At 44°C, PavanOS reduces refresh rate from 90Hz to 60Hz automatically. At 47°C, intensive apps and games are suspended, and a high-temperature warning modal is displayed.
+- Mitigation: Avoid charging while playing graphics-intensive games. Remove heavy silicone or leather protective cases while fast charging.
+
+## 4. Water Ingress & IP54 Guidelines
+- IP54 Limitations: IP54 resists rain and water splashes. It will NOT survive submersion in sinks, pools, or ocean water.
+- Moisture Detected Warning:
+  - If the warning "Moisture detected in charging port. Unplug charger" appears, charging is electronically disabled to prevent electrolytic pin erosion.
+  - Do NOT insert cotton buds or paper towels into the port.
+  - Leave the phone horizontal with the port facing an airflow source (fan) for 2 to 3 hours until the sensor alert disappears.
+
+## 5. System Crashes & Recovery Mode
+If the device fails to boot into PavanOS:
+1. Power off the device completely.
+2. Hold Power Button + Volume Up until the Recovery Mode screen appears.
+3. Use volume buttons to highlight Wipe Cache Partition and tap Power to confirm. This clears corrupted system cache without erasing personal photos or contacts.
+4. Select Reboot System Now.

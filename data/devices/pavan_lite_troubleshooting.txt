@@ -1,0 +1,57 @@
+---
+brand: PavanTech
+model: Pavan Lite
+doc_type: troubleshooting
+title: Pavan Lite Troubleshooting Guide
+---
+
+# Pavan Lite - Comprehensive Troubleshooting Guide
+
+## 1. Battery & Power Issues
+
+### Issue: Rapid Battery Drain
+- Root Cause: Background applications syncing continuously or screen brightness set to maximum.
+- Resolution Steps:
+  1. Navigate to Settings > Battery > Battery Saver and enable Adaptive Battery.
+  2. Check Battery Usage for misbehaving third-party apps consuming above 15% power in the background. Tap the offending application and select Restrict Background Activity.
+  3. Reduce screen timeout to 30 seconds under Settings > Display > Screen Timeout.
+  4. Note that normal standby battery drain for the 5,000 mAh battery is 3% to 5% overnight (8 hours). If drain exceeds 20% in standby without active apps, run a battery diagnostic via Settings > Support > Diagnostics.
+
+### Issue: Device Not Charging or Charging Slowly
+- Specifications: The Pavan Lite charges at a maximum of 18W (9V/2A). A full 0-100% charge takes approximately 1 hour and 50 minutes.
+- Resolution Steps:
+  1. Ensure you are using the official 18W PavanTech charger or an authorized Quick Charge 3.0 / USB-PD compliant adapter.
+  2. If the battery percentage does not increment or shows "Slow Charging":
+     - Inspect the USB Type-C port on the bottom for lint or debris using a wooden or plastic toothpick. Never use metal pins.
+     - Test with an alternative USB-C cable.
+  3. If charging stops at 80%, check whether Smart Charging Protection is enabled in Settings > Battery, which pauses charging to preserve battery longevity.
+
+## 2. Screen & Touch Responsiveness
+
+### Issue: Touch Screen Latency or Ghost Touches
+- Resolution Steps:
+  1. Remove any thick third-party tempered glass screen protectors that lack high-sensitivity touch ratings.
+  2. Clean the LCD panel with a dry microfiber cloth; moisture, grease, or static buildup on the 60Hz capacitive glass can cause ghost touch registrations.
+  3. Perform a soft reboot: Hold Power + Volume Down for 7 seconds.
+  4. If ghost touch persists in Safe Mode, it indicates physical digitizer damage requiring screen replacement.
+
+## 3. Thermal & Overheating Management
+- Thresholds: Normal operating temperature is between 25°C and 38°C. If internal battery temperature reaches 43°C, the device enters thermal throttling mode.
+- Protection Mechanism: When the device exceeds 45°C, Pavan Lite displays a "Device Temperature Warning" and automatically disables the camera flash, dims the LCD brightness by 40%, and reduces CPU clock speed.
+- Recovery: Move the phone away from direct sunlight, remove protective phone cases, cease intensive gaming or video recording, and allow 10 minutes of idle cooling.
+
+## 4. Water or Liquid Exposure Protocol
+- Warning: Pavan Lite does NOT have an IP67 or IP68 water resistance rating. Liquid damage is not covered under the standard warranty.
+- Immediate Emergency Steps:
+  1. Immediately power down the phone if it is on. Do NOT attempt to turn it on or plug it into a charger.
+  2. Wipe the exterior thoroughly with an absorbent lint-free towel.
+  3. Gently tap the phone against your palm with the USB-C port facing downward to shake out trapped moisture.
+  4. Leave the phone in an upright position in a well-ventilated dry room for at least 24 hours. Do NOT use heat guns, hair dryers, or place the phone in rice (rice dust damages the charging port and speaker grill).
+  5. Bring the phone to an authorized PavanTech Service Center for chemical drying and corrosion inspection.
+
+## 5. Software Freezes & Safe Mode
+### Booting into Safe Mode:
+1. With the device powered on, press and hold the Power Button until the Power Off menu appears.
+2. Touch and hold the Power Off icon on the screen until the "Reboot to Safe Mode" prompt appears.
+3. Tap OK. The device will restart, and "Safe Mode" will be displayed in the lower-left corner.
+4. If freezes cease while in Safe Mode, uninstall recently downloaded third-party apps.

@@ -1,0 +1,48 @@
+---
+brand: PavanTech
+model: Pavan X2
+doc_type: troubleshooting
+title: Pavan X2 Troubleshooting Guide
+---
+
+# Pavan X2 - Comprehensive Troubleshooting Guide
+
+## 1. Battery & 67W TurboCharge Issues
+
+### Issue: 67W TurboCharge Handshake Failure
+- Description: The phone only charges at standard 15W speed despite being plugged into the official 67W power adapter.
+- Resolution Steps:
+  1. Inspect the cable for the proprietary 6A E-marker identification chip. Third-party 3A cables will restrict the charger to 27W or 18W.
+  2. Verify that Settings > Battery > TurboCharge Acceleration is toggled ON. When disabled, the phone uses gentle 30W charging to minimize long-term battery wear.
+  3. Thermal Throttle: If battery temperature is above 37°C when plugged in, TurboCharge will limit power to 33W until the battery cools down. Place the phone on a cool, hard surface rather than on a bed or sofa.
+
+### Issue: Battery Drain on 120Hz Display
+- Resolution Steps:
+  1. Go to Settings > Display > Refresh Rate and switch from "Forced 120Hz" to "Dynamic Adaptive (1-120Hz)". Dynamic mode automatically lowers refresh rate to 30Hz or 10Hz when viewing static images or reading text, saving up to 18% battery.
+  2. Turn on Dark Mode under Settings > Display. Because the AMOLED display turns off black pixels completely, Dark Mode saves significant energy on 1.5K panels.
+
+## 2. IP68 Submersion & Moisture Management
+
+### Guidelines for Water Exposure:
+- The Pavan X2 is IP68 rated for fresh water up to 1.5 meters for 30 minutes.
+- Important Exclusions: Salt water (ocean), chlorinated swimming pool water, soapy water, hot tubs/saunas are NOT covered. Salt and chlorine corrode the rubber seals and charging pins.
+- Post-Submersion Water Clearing:
+  1. If submerged in chlorinated or dirty water, rinse gently with clean tap water for 5 seconds.
+  2. Wipe dry with a microfiber cloth.
+  3. Open the phone dialer and enter *#*#5478#*#* to trigger the Pavan Speaker Water Ejection Tone, which vibrates the dual speaker membranes at 165Hz to expel trapped water droplets.
+  4. Wait a minimum of 4 hours before connecting any wired charger. Wireless charging is not supported on this model.
+
+## 3. Screen Tint & Touch Responsiveness
+
+### Issue: Color Calibration Discrepancy or Jitter
+- Resolution Steps:
+  1. Go to Settings > Display > Color Scheme. Change from "Vivid" to "Standard / Natural" for sRGB color accuracy.
+  2. Adjust the color temperature slider to Warm if whites appear overly blue or cool.
+  3. If touch jitter occurs during fast gaming: Go to Settings > System > Game Space and calibrate Touch Sampling Rate to 360Hz.
+
+## 4. Software Crashes & Bootloop Resolution
+- If the device reboots randomly after a firmware update:
+  1. Connect the phone to a PC or charger.
+  2. Hold Power + Volume Down for 12 seconds to perform a hard reboot.
+  3. If bootloop persists, boot into Recovery: Turn off device, hold Power + Volume Up until the Pavan Recovery menu displays.
+  4. Select Safe Boot to disable newly installed system modules.

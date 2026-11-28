@@ -1,0 +1,73 @@
+---
+brand: PavanTech
+model: all
+doc_type: repair_pricing
+title: PavanTech Out-of-Warranty Spare Parts & Repair Pricing Guide
+---
+
+# PavanTech Official Out-of-Warranty Repair Price List
+
+All prices listed below are standard out-of-warranty replacement costs in USD ($). Prices include genuine PavanTech original spare parts and standard labor fees. Local sales tax (VAT/GST) is calculated at checkout.
+
+Component Repair Prices:
+- Front Screen / Display Assembly:
+  * Pavan Lite: $45
+  * Pavan X1: $85 (AMOLED 90Hz)
+  * Pavan X2: $145 (1.5K AMOLED 120Hz)
+  * Pavan X2 Pro: $220 (2K LTPO Curved 144Hz)
+
+- Battery Replacement (Genuine Part + Labor):
+  * Pavan Lite: $25
+  * Pavan X1: $35
+  * Pavan X2: $45
+  * Pavan X2 Pro: $65 (Dual-Cell 120W System)
+
+- Rear Glass / Back Panel Cover:
+  * Pavan Lite: $18 (Polycarbonate)
+  * Pavan X1: $30 (Glass)
+  * Pavan X2: $45 (Gorilla Glass)
+  * Pavan X2 Pro: $65 (Ceramic / AG Glass)
+
+- Main Motherboard (Base Storage Tier):
+  * Pavan Lite: $70
+  * Pavan X1: $120
+  * Pavan X2: $190
+  * Pavan X2 Pro: $290
+
+- Main Motherboard (Top Storage Tier):
+  * Pavan Lite: $85
+  * Pavan X1: $145
+  * Pavan X2: $230
+  * Pavan X2 Pro: $350
+
+- Rear Camera Module Assembly:
+  * Pavan Lite: $30
+  * Pavan X1: $50
+  * Pavan X2: $85 (OIS Triple Cam)
+  * Pavan X2 Pro: $130 (Periscope + 50MP Sony)
+
+- Front Selfie Camera:
+  * Pavan Lite: $15
+  * Pavan X1: $22
+  * Pavan X2: $30
+  * Pavan X2 Pro: $40
+
+- Charging Port Sub-Board (USB-C):
+  * Pavan Lite: $18
+  * Pavan X1: $24
+  * Pavan X2: $32
+  * Pavan X2 Pro: $42
+
+- Speaker Assembly / Earpiece:
+  * Pavan Lite: $12
+  * Pavan X1: $18
+  * Pavan X2: $25
+  * Pavan X2 Pro: $35
+
+## Diagnostic and Inspection Fees
+- Under Warranty: $0 (Free inspection and diagnosis).
+- Out of Warranty (Repair Accepted): Diagnostic fee is waived when the repair is approved.
+- Out of Warranty (Repair Declined): A flat $15 inspection fee applies for technician labor and diagnostic report.
+
+## Warranty on Replaced Spare Parts
+Every genuine spare part replaced at an authorized service center comes with a 90-day warranty against manufacturing defects starting from the repair pickup date.
