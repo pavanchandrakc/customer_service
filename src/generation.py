@@ -5,7 +5,7 @@ Combines Device Detection, Metadata-Filtered Retrieval, and Grounded LLM
 Generation with strict citation rules and no-hallucination guardrails.
 """
 
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, Iterator, List, Optional
 
 import ollama
 
@@ -54,6 +54,18 @@ class PavanSupportEngine:
         self.llm_model = llm_model
         self.client = ollama.Client()
 
+    def _build_messages(
+        self, query: str, device: str, context_chunks: List[Dict[str, Any]]
+    ) -> List[Dict[str, str]]:
+        formatted_context = format_context_for_prompt(context_chunks)
+        system_content = SYSTEM_PROMPT_TEMPLATE.format(
+            device=device, context=formatted_context
+        )
+        return [
+            {"role": "system", "content": system_content},
+            {"role": "user", "content": query},
+        ]
+
     def generate_grounded_answer(
         self,
         query: str,
@@ -64,45 +76,50 @@ class PavanSupportEngine:
         """
         Calls Ollama (llama3.1:8b) with the grounded context and query.
         """
-        formatted_context = format_context_for_prompt(context_chunks)
-
-        system_content = SYSTEM_PROMPT_TEMPLATE.format(
-            device=device, context=formatted_context
-        )
-
-        messages = [
-            {"role": "system", "content": system_content},
-            {"role": "user", "content": query},
-        ]
-
+        messages = self._build_messages(query, device, context_chunks)
         response = self.client.chat(
             model=self.llm_model,
             messages=messages,
             options={
                 "num_gpu": 0,  # Guaranteed CPU stability on Windows
                 "temperature": temperature,
-                "num_predict": 400,
+                "num_predict": 300,
             },
         )
-
         return response.get("message", {}).get("content", "").strip()
 
-    def answer_query(
-        self, query: str, current_device: Optional[str] = None, top_k: int = 4
+    def stream_grounded_answer(
+        self,
+        query: str,
+        device: str,
+        context_chunks: List[Dict[str, Any]],
+        temperature: float = 0.1,
+    ) -> Iterator[str]:
+        """
+        Streams tokens from Ollama (llama3.1:8b) for responsive UI output.
+        """
+        messages = self._build_messages(query, device, context_chunks)
+        stream = self.client.chat(
+            model=self.llm_model,
+            messages=messages,
+            stream=True,
+            options={
+                "num_gpu": 0,
+                "temperature": temperature,
+                "num_predict": 300,
+            },
+        )
+        for chunk in stream:
+            content = chunk.get("message", {}).get("content", "")
+            if content:
+                yield content
+
+    def prepare_query(
+        self, query: str, current_device: Optional[str] = None, top_k: int = 3
     ) -> Dict[str, Any]:
         """
-        Main query entry point for user interaction.
-
-        Workflow:
-        1. Resolve device:
-           - Use current_device if already known in conversation.
-           - Else detect device from the query text.
-           - If still unknown -> return clarification prompt
-             (DO NOT answer generically).
-        2. Retrieve metadata-filtered chunks (model == device OR model == 'all').
-        3. Generate grounded answer citing retrieved sources.
+        Resolves the device and retrieves matching chunks without generating yet.
         """
-        # Step 1: Device Resolution
         active_device = current_device
         if not active_device:
             active_device = detect_device(query, use_llm_fallback=True)
@@ -112,21 +129,14 @@ class PavanSupportEngine:
                 "status": "needs_device",
                 "device": None,
                 "response": get_device_clarification_prompt(),
+                "chunks": [],
                 "sources": [],
                 "context": "",
             }
 
-        # Step 2: Retrieval with device metadata filter
         retrieved_chunks = self.retriever.retrieve(
             query=query, model_name=active_device, top_k=top_k
         )
-
-        # Step 3: Grounded LLM Generation
-        answer = self.generate_grounded_answer(
-            query=query, device=active_device, context_chunks=retrieved_chunks
-        )
-
-        # Format sources summary for caller / UI
         sources_summary = [
             {
                 "title": chunk["title"],
@@ -138,9 +148,35 @@ class PavanSupportEngine:
         ]
 
         return {
-            "status": "answered",
+            "status": "ready",
             "device": active_device,
-            "response": answer,
+            "chunks": retrieved_chunks,
             "sources": sources_summary,
             "context": format_context_for_prompt(retrieved_chunks),
+        }
+
+    def answer_query(
+        self, query: str, current_device: Optional[str] = None, top_k: int = 4
+    ) -> Dict[str, Any]:
+        """
+        End-to-end synchronous query entry point.
+        """
+        prep = self.prepare_query(
+            query=query, current_device=current_device, top_k=top_k
+        )
+        if prep["status"] == "needs_device":
+            return prep
+
+        answer = self.generate_grounded_answer(
+            query=query,
+            device=prep["device"],
+            context_chunks=prep["chunks"],
+        )
+
+        return {
+            "status": "answered",
+            "device": prep["device"],
+            "response": answer,
+            "sources": prep["sources"],
+            "context": prep["context"],
         }
