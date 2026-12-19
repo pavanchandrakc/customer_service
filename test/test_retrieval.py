@@ -5,6 +5,11 @@ Runs sample customer queries with device filters, prints the retrieved chunks
 with similarity scores, and asserts that no cross-device contamination occurs.
 """
 
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 from src.retrieval import PavanRetriever, format_context_for_prompt
 
 def run_retrieval_tests():

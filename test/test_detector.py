@@ -5,6 +5,11 @@ Tests Tier 1 keyword matching, Tier 2 LLM fallback (Ollama),
 and verifies that generic/device-missing queries return None so the bot asks the user.
 """
 
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 from src.detector import (
     detect_device,
     detect_device_keyword,
