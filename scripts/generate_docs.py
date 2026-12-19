@@ -37,7 +37,6 @@ If the device becomes frozen or unresponsive:
 2. Release both buttons immediately when the PavanTech boot logo appears on the LCD screen.
 3. Allow the device 30-45 seconds to perform a clean system restart.
 """,
-
     "data/devices/pavan_lite_troubleshooting.txt": """---
 brand: PavanTech
 model: Pavan Lite
@@ -96,7 +95,6 @@ title: Pavan Lite Troubleshooting Guide
 3. Tap OK. The device will restart, and "Safe Mode" will be displayed in the lower-left corner.
 4. If freezes cease while in Safe Mode, uninstall recently downloaded third-party apps.
 """,
-
     # ------------------ PAVAN X1 ------------------
     "data/devices/pavan_x1_manual.txt": """---
 brand: PavanTech
@@ -126,7 +124,6 @@ If the Pavan X1 is unresponsive:
 2. Continue holding until the phone vibrates and the PavanTech animated boot logo appears.
 3. Release both buttons and allow normal boot sequence to complete.
 """,
-
     "data/devices/pavan_x1_troubleshooting.txt": """---
 brand: PavanTech
 model: Pavan X1
@@ -180,7 +177,6 @@ If the device fails to boot into PavanOS:
 3. Use volume buttons to highlight Wipe Cache Partition and tap Power to confirm. This clears corrupted system cache without erasing personal photos or contacts.
 4. Select Reboot System Now.
 """,
-
     # ------------------ PAVAN X2 ------------------
     "data/devices/pavan_x2_manual.txt": """---
 brand: PavanTech
@@ -210,7 +206,6 @@ If the Pavan X2 freezes:
 2. Hold through the initial screen vibration until the secondary haptic pulse triggers and the PavanTech logo appears.
 3. Release both buttons.
 """,
-
     "data/devices/pavan_x2_troubleshooting.txt": """---
 brand: PavanTech
 model: Pavan X2
@@ -260,7 +255,6 @@ title: Pavan X2 Troubleshooting Guide
   3. If bootloop persists, boot into Recovery: Turn off device, hold Power + Volume Up until the Pavan Recovery menu displays.
   4. Select Safe Boot to disable newly installed system modules.
 """,
-
     # ------------------ PAVAN X2 PRO ------------------
     "data/devices/pavan_x2_pro_manual.txt": """---
 brand: PavanTech
@@ -291,7 +285,6 @@ If the Pavan X2 Pro is completely unresponsive:
 2. The device will deliver a distinct dual-haptic feedback vibration and reboot into the secure bootloader.
 3. Release the button when the PavanTech Pro crest illuminates on the display.
 """,
-
     "data/devices/pavan_x2_pro_troubleshooting.txt": """---
 brand: PavanTech
 model: Pavan X2 Pro
@@ -340,7 +333,6 @@ title: Pavan X2 Pro Troubleshooting Guide
   - Navigate to Settings > Sound & Vibration > Clear Speaker Moisture to run the automatic 60-second acoustic pulse cycle.
   - Do NOT insert needles, paper clips, or foreign tools into the speaker ports or microphone pinholes.
 """,
-
     # ------------------ COMPANY-WIDE DOCUMENTS ------------------
     "data/company/warranty_policy.txt": """---
 brand: PavanTech
@@ -377,7 +369,6 @@ PavanTech provides a manufacturer's limited warranty covering material defects a
 2. Check warranty status online via the PavanTech Portal or by dialing *#06# to get your IMEI and entering it in the Pavan Care app.
 3. Visit any Authorized PavanTech Service Center or create a Mail-in Repair ticket.
 """,
-
     "data/company/repair_pricing.txt": """---
 brand: PavanTech
 model: all
@@ -452,7 +443,6 @@ Component Repair Prices:
 ## Warranty on Replaced Spare Parts
 Every genuine spare part replaced at an authorized service center comes with a 90-day warranty against manufacturing defects starting from the repair pickup date.
 """,
-
     "data/company/service_centers.txt": """---
 brand: PavanTech
 model: all
@@ -491,7 +481,6 @@ If you do not live near an authorized service center:
 4. Back up your data and remove PIN/passwords or enable Maintenance Mode (Settings > Security > Maintenance Mode) so technicians cannot access private photos or chats.
 5. Drop off the package at any authorized courier depot. You can track live repair progress via your ticket ID.
 """,
-
     "data/company/faq.txt": """---
 brand: PavanTech
 model: all
@@ -537,8 +526,9 @@ Yes. All PavanTech smartphones adhere to universal USB-PD (Power Delivery) stand
 
 ### Q6: How does the PavanTech Trade-In Program work?
 Customers can trade in any functional PavanTech or approved third-party smartphone during purchase for instant credit towards a new Pavan device. Trade-in valuation is assessed based on screen condition, body scratches, and battery health grade.
-"""
+""",
 }
+
 
 def create_documents():
     print("Generating PavanTech knowledge base documents (.txt)...")
@@ -550,6 +540,7 @@ def create_documents():
         print(f"  [+] Created: {file_path}")
         count += 1
     print(f"\nSuccessfully generated {count} knowledge base documents as .txt!")
+
 
 if __name__ == "__main__":
     create_documents()

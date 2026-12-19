@@ -15,7 +15,11 @@ EXPECTED_FILES = [
     ("data/devices/pavan_x2_manual.txt", "Pavan X2", "specs_manual"),
     ("data/devices/pavan_x2_troubleshooting.txt", "Pavan X2", "troubleshooting"),
     ("data/devices/pavan_x2_pro_manual.txt", "Pavan X2 Pro", "specs_manual"),
-    ("data/devices/pavan_x2_pro_troubleshooting.txt", "Pavan X2 Pro", "troubleshooting"),
+    (
+        "data/devices/pavan_x2_pro_troubleshooting.txt",
+        "Pavan X2 Pro",
+        "troubleshooting",
+    ),
     # Company-wide docs
     ("data/company/warranty_policy.txt", "all", "warranty"),
     ("data/company/repair_pricing.txt", "all", "repair_pricing"),
@@ -23,14 +27,15 @@ EXPECTED_FILES = [
     ("data/company/faq.txt", "all", "faq"),
 ]
 
+
 def parse_frontmatter(file_path):
     with open(file_path, "r", encoding="utf-8") as f:
         content = f.read()
-    
+
     match = re.match(r"^---\s*\n(.*?)\n---\s*\n(.*)$", content, re.DOTALL)
     if not match:
         return None, content
-    
+
     fm_text, body = match.groups()
     metadata = {}
     for line in fm_text.strip().split("\n"):
@@ -39,30 +44,31 @@ def parse_frontmatter(file_path):
             metadata[key.strip()] = val.strip()
     return metadata, body
 
+
 def validate_dataset():
     print("=" * 60)
     print("PavanTech Knowledge Base - Step 2 Dataset Validation (.txt)")
     print("=" * 60)
-    
+
     all_passed = True
     for file_path, exp_model, exp_doc_type in EXPECTED_FILES:
         if not os.path.exists(file_path):
             print(f"[FAIL] Missing file: {file_path}")
             all_passed = False
             continue
-        
+
         metadata, body = parse_frontmatter(file_path)
         if not metadata:
             print(f"[FAIL] Missing metadata header: {file_path}")
             all_passed = False
             continue
-        
+
         # Check metadata fields
         brand = metadata.get("brand")
         model = metadata.get("model")
         doc_type = metadata.get("doc_type")
         title = metadata.get("title")
-        
+
         errors = []
         if brand != "PavanTech":
             errors.append(f"brand='{brand}' (expected 'PavanTech')")
@@ -74,7 +80,7 @@ def validate_dataset():
             errors.append("missing title")
         if len(body.strip()) < 100:
             errors.append("body too short (<100 chars)")
-            
+
         if errors:
             print(f"[FAIL] {file_path}: {', '.join(errors)}")
             all_passed = False
@@ -88,6 +94,7 @@ def validate_dataset():
         print("Validation errors detected.")
     print("=" * 60)
     return all_passed
+
 
 if __name__ == "__main__":
     validate_dataset()
