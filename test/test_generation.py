@@ -8,6 +8,11 @@ Tests end-to-end RAG workflow:
 4. Multi-turn device memory persistence
 """
 
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 from src.generation import PavanSupportEngine
 
 def run_generation_tests():

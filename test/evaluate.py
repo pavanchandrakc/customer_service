@@ -8,8 +8,13 @@ Measures:
 4. Hallucination Guardrail Compliance on adversarial out-of-bounds questions
 """
 
+import os
+import sys
 import time
 from typing import List, Dict, Any
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
 from src.retrieval import PavanRetriever, format_context_for_prompt
 from src.generation import PavanSupportEngine
 
