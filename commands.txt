@@ -1,0 +1,64 @@
+====================================================================
+PavanTech Customer Support RAG - Commands to Run from Scratch
+====================================================================
+
+1. CLONE & ENTER PROJECT (skip if already in D:\RAG)
+--------------------------------------------------------------------
+git clone https://github.com/pavanchandrakc/customer_service.git
+cd customer_service
+
+2. CREATE & ACTIVATE VIRTUAL ENVIRONMENT (Windows PowerShell)
+--------------------------------------------------------------------
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+3. INSTALL DEPENDENCIES (CPU PyTorch first to avoid 2.5GB CUDA download)
+--------------------------------------------------------------------
+pip install --upgrade pip
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install -r requirements.txt
+
+4. INSTALL OLLAMA & PULL MODEL
+--------------------------------------------------------------------
+# Download & install Ollama from: https://ollama.com/download
+# Make sure Ollama is running in the system tray, then run:
+ollama pull llama3.1:8b
+
+5. VERIFY ENVIRONMENT SETUP
+--------------------------------------------------------------------
+python test/test_setup.py
+
+6. (OPTIONAL) REGENERATE KNOWLEDGE BASE .TXT DOCS & VALIDATE
+--------------------------------------------------------------------
+python scripts/generate_docs.py
+python test/test_dataset.py
+
+7. INGEST DOCUMENTS INTO CHROMADB VECTOR STORE
+--------------------------------------------------------------------
+python -m src.ingestion
+
+8. RUN MODULE TESTS & BENCHMARK EVALUATION
+--------------------------------------------------------------------
+python test/test_ingestion.py
+python test/test_retrieval.py
+python test/test_detector.py
+python test/test_generation.py
+
+# Fast retrieval & metadata isolation check (15 questions, <1s):
+python test/evaluate.py --retrieval-only
+
+# Full 15-question benchmark including Ollama LLM spot-checks:
+python test/evaluate.py
+
+9. LAUNCH THE STREAMLIT CHATBOT UI
+--------------------------------------------------------------------
+streamlit run app.py
+
+10. (DEV) LINT & FORMAT CHECKS BEFORE RAISING A PR
+--------------------------------------------------------------------
+pip install flake8 black isort
+isort .
+black .
+isort --check-only --diff .
+black --check --diff .
+flake8 .
