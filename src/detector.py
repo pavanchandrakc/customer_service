@@ -9,15 +9,11 @@ Implements a 2-tier detection pipeline:
 
 import re
 from typing import Optional
+
 import ollama
 
 # Canonical list of supported devices
-SUPPORTED_MODELS = [
-    "Pavan Lite",
-    "Pavan X1",
-    "Pavan X2",
-    "Pavan X2 Pro"
-]
+SUPPORTED_MODELS = ["Pavan Lite", "Pavan X1", "Pavan X2", "Pavan X2 Pro"]
 
 # Ordered with X2 Pro checked before X2 to prevent partial matching
 REGEX_PATTERNS = [
@@ -41,10 +37,7 @@ def detect_device_keyword(text: str) -> Optional[str]:
     return None
 
 
-def detect_device_llm(
-    text: str,
-    model_name: str = "llama3.1:8b"
-) -> Optional[str]:
+def detect_device_llm(text: str, model_name: str = "llama3.1:8b") -> Optional[str]:
     """
     Tier 2: LLM fallback for ambiguous or conversational mentions
     (e.g., 'the flagship with 120W charging' or 'the budget edition').
@@ -61,8 +54,10 @@ User message: "{text}"
 
 Task:
 Identify which PavanTech phone model the user is referring to.
-If the user specifies or clearly implies one of the 4 models, reply ONLY with that exact model name.
-If the user does NOT mention or clearly describe any specific model, reply ONLY with: UNKNOWN
+If the user specifies or clearly implies one of the 4 models, reply ONLY with that exact
+model name.
+If the user does NOT mention or clearly describe any specific model, reply ONLY with:
+UNKNOWN
 
 Your response must be exactly one of:
 Pavan Lite
@@ -77,13 +72,14 @@ UNKNOWN"""
             model=model_name,
             prompt=prompt,
             options={
-                "num_gpu": 0,         # Force CPU inference to prevent CUDA initialization crash
+                # Force CPU inference to prevent CUDA initialization crash
+                "num_gpu": 0,
                 "temperature": 0.0,
-                "num_predict": 15
-            }
+                "num_predict": 15,
+            },
         )
         answer = response.get("response", "").strip()
-        
+
         # Check Pavan X2 Pro FIRST so substring "Pavan X2" doesn't prematurely trigger
         if "x2 pro" in answer.lower():
             return "Pavan X2 Pro"
@@ -97,9 +93,7 @@ UNKNOWN"""
 
 
 def detect_device(
-    text: str,
-    use_llm_fallback: bool = True,
-    llm_model: str = "llama3.1:8b"
+    text: str, use_llm_fallback: bool = True, llm_model: str = "llama3.1:8b"
 ) -> Optional[str]:
     """
     Full detection pipeline:
@@ -111,11 +105,11 @@ def detect_device(
     match = detect_device_keyword(text)
     if match:
         return match
-        
+
     # Tier 2: LLM Fallback
     if use_llm_fallback:
         return detect_device_llm(text, model_name=llm_model)
-        
+
     return None
 
 
@@ -125,7 +119,8 @@ def get_device_clarification_prompt() -> str:
     Rule: Never give a generic answer when the device is unknown!
     """
     return (
-        "To give you the exact steps for your phone, could you please specify which PavanTech model you are using?\n\n"
+        "To give you the exact steps for your phone, could you please specify "
+        "which PavanTech model you are using?\n\n"
         "Options:\n"
         "1. **Pavan Lite** (Value edition, 18W charging)\n"
         "2. **Pavan X1** (Mid-range, 33W FastCharge)\n"
