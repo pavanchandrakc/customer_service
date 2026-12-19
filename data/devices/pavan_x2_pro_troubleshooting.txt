@@ -1,0 +1,47 @@
+---
+brand: PavanTech
+model: Pavan X2 Pro
+doc_type: troubleshooting
+title: Pavan X2 Pro Troubleshooting Guide
+---
+
+# Pavan X2 Pro - Comprehensive Troubleshooting Guide
+
+## 1. Battery, 120W HyperCharge & Wireless Charging
+
+### Issue: 120W HyperCharge Drops to Lower Wattage
+- Technical Context: The Pavan X2 Pro utilizes a dual-cell 5,000 mAh system. To maintain battery safety, 120W HyperCharge operates in two user-selectable profiles: Safe Fast and Max HyperCharge.
+- Resolution Steps:
+  1. Open Settings > Battery > HyperCharge Settings and ensure Boost Charging Speed is enabled. When disabled, the phone caps charging at 65W to minimize thermal generation.
+  2. Inspect the GaN 120W wall adapter and the dedicated 10A Type-C to Type-C cable. Standard USB cables lack the internal pin layout for 120W dual-cell delivery and will cap at 30W.
+  3. If phone temperature reaches 39°C, the power management IC switches to 80W mode automatically until temperature normalizes.
+
+### Issue: 50W Wireless AirCharge or Reverse Charging Not Functioning
+- Resolution Steps:
+  1. Ensure the phone is centered on the Pavan AirDock charging coil. Alignment offset greater than 8mm prevents high-speed induction.
+  2. Remove metallic cases or cases thicker than 4mm.
+  3. To use Reverse Wireless Charging:
+     - Go to Settings > Battery > Reverse Wireless Power.
+     - Toggle the feature ON.
+     - Place your Qi-certified earbuds or smartwatch directly in the center of the rear glass cover.
+     - Note: Reverse charging automatically shuts off when the Pavan X2 Pro battery level drops below 25%.
+
+## 2. LTPO Display & Ultrasonic Fingerprint Issues
+
+### Issue: Ultrasonic Fingerprint Sensor Not Recognizing Finger
+- Resolution Steps:
+  1. Unlike the optical sensors on X1 and X2, the X2 Pro features a 3D Ultrasonic sensor. Standard UV-glue or thick non-certified glass screen protectors block ultrasonic sound waves. Only use PavanTech Certified Ultrasonic screen protectors.
+  2. Re-register fingerprints under Settings > Security > Biometrics. Press firmly during the 3D depth-mapping calibration.
+  3. The ultrasonic sensor operates even with wet or greasy fingers; however, direct screen cracks directly above the sensor will require panel replacement.
+
+## 3. High Performance Thermal Management
+- Specifications: The PavanSilicon 900 Ultra is equipped with dual vapor chambers. Normal peak gaming temperature reaches 42°C-44°C.
+- Thermal Protection: If internal die temperature reaches 48°C, the device enforces Extreme Thermal Protection, capping the LTPO screen to 60Hz and reducing GPU frequency by 20%.
+- Recommendation: In ambient temperatures exceeding 35°C, utilize the Pavan IceClip external cooler or switch to "Balanced Mode" in Game Space.
+
+## 4. Water Submersion & Acoustic Membrane Drying
+- IP68 Rating: Rated for 2 meters depth for 45 minutes in fresh water.
+- Acoustic Membrane Protocol:
+  - After water exposure, the quad speakers may sound muffled for 1 to 2 hours while water evaporates from the outer acoustic mesh.
+  - Navigate to Settings > Sound & Vibration > Clear Speaker Moisture to run the automatic 60-second acoustic pulse cycle.
+  - Do NOT insert needles, paper clips, or foreign tools into the speaker ports or microphone pinholes.

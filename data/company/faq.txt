@@ -1,0 +1,45 @@
+---
+brand: PavanTech
+model: all
+doc_type: faq
+title: PavanTech Frequently Asked Questions (FAQ)
+---
+
+# PavanTech Customer Support - Frequently Asked Questions
+
+## General Questions
+
+### Q1: What models does PavanTech offer?
+PavanTech currently manufactures four smartphone models:
+1. Pavan Lite - Value-focused endurance phone with 5,000 mAh battery and 18W charging.
+2. Pavan X1 - Balanced mid-ranger with 90Hz AMOLED display and 33W FastCharge.
+3. Pavan X2 - Flagship with 120Hz AMOLED, IP68 water resistance, and 67W TurboCharge.
+4. Pavan X2 Pro - Ultra-premium flagship with 144Hz LTPO display, IP68, 120W HyperCharge, and 50W wireless AirCharge.
+
+### Q2: How do I back up my device before repair or reset?
+- Open Settings > System > Backup & Restore.
+- Select Pavan Cloud Backup to back up contacts, messages, call logs, and device settings automatically.
+- For photos, videos, and large documents, connect your phone to a computer via USB cable (select File Transfer / MTP mode) or use Google Drive / OneDrive.
+- Before submitting your device to a service center, enable Maintenance Mode (Settings > Security > Maintenance Mode) which hides your personal data while allowing technicians to run hardware diagnostic tools.
+
+### Q3: Which PavanTech devices support eSIM?
+- Pavan Lite: Physical Dual SIM only (Nano-SIM). No eSIM support.
+- Pavan X1: Physical Dual SIM only (Nano-SIM). No eSIM support.
+- Pavan X2: Supports 1 Physical Nano-SIM + 1 eSIM, or 2 Physical Nano-SIMs.
+- Pavan X2 Pro: Supports Dual eSIM (active simultaneous) or 1 Physical Nano-SIM + 1 eSIM.
+
+### Q4: What is the official PavanOS update commitment?
+- Pavan Lite: 1 major Android OS upgrade, 2 years of quarterly security patches.
+- Pavan X1: 2 major Android OS upgrades, 3 years of bi-monthly security patches.
+- Pavan X2: 3 major Android OS upgrades, 4 years of monthly security patches.
+- Pavan X2 Pro: 4 major Android OS upgrades, 5 years of monthly security patches.
+
+### Q5: Can I use third-party chargers with my PavanTech phone?
+Yes. All PavanTech smartphones adhere to universal USB-PD (Power Delivery) standards:
+- Pavan Lite: Negotiates standard 5V/2A (10W) or 9V/2A (18W).
+- Pavan X1: Charges up to 15W-18W on standard USB-PD chargers; full 33W requires the official PavanTech 33W charger.
+- Pavan X2: Reaches up to 27W-45W on standard USB-PD PPS adapters; maximum 67W requires the official TurboCharge adapter.
+- Pavan X2 Pro: Charges up to 45W-65W on USB-PD PPS chargers; maximum 120W HyperCharge requires the official PavanTech 120W GaN adapter and 10A cable.
+
+### Q6: How does the PavanTech Trade-In Program work?
+Customers can trade in any functional PavanTech or approved third-party smartphone during purchase for instant credit towards a new Pavan device. Trade-in valuation is assessed based on screen condition, body scratches, and battery health grade.

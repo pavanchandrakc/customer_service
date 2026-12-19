@@ -2,10 +2,13 @@
 Verification script for Step 1 setup.
 Run this script to confirm your environment, dependencies, and Ollama connection.
 """
+
 import sys
+
 
 def check_python():
     print(f"[1/4] Python Version: {sys.version.split()[0]} -> OK")
+
 
 def check_packages():
     print("[2/4] Checking Python packages...")
@@ -20,17 +23,22 @@ def check_packages():
             all_ok = False
     return all_ok
 
+
 def check_ollama():
     print("[3/4] Checking Ollama connection and model...")
     try:
         import ollama
+
         client = ollama.Client()
         response = client.list()
         # Handle models attribute or dict depending on ollama version
-        models = [m.model if hasattr(m, 'model') else m.get('name', '') for m in getattr(response, 'models', response)]
-        print(f"      - Ollama Service: Running")
+        models = [
+            m.model if hasattr(m, "model") else m.get("name", "")
+            for m in getattr(response, "models", response)
+        ]
+        print("      - Ollama Service: Running")
         print(f"      - Available Models: {models}")
-        
+
         target = "llama3.1:8b"
         # Check if target or target:latest or llama3.1 is in models
         has_model = any(target in m for m in models)
@@ -38,21 +46,27 @@ def check_ollama():
             print(f"      - Target Model '{target}': Ready!")
             return True
         else:
-            print(f"      - Target Model '{target}': NOT FOUND (Run: ollama pull {target})")
+            print(
+                f"      - Target Model '{target}': "
+                f"NOT FOUND (Run: ollama pull {target})"
+            )
             return False
     except Exception as e:
-        print(f"      - Ollama Service Error: Could not connect to Ollama.")
+        print("      - Ollama Service Error: Could not connect to Ollama.")
         print(f"        Details: {e}")
-        print(f"        Please make sure Ollama is installed and running.")
+        print("        Please make sure Ollama is installed and running.")
         return False
+
 
 def check_directories():
     import os
+
     print("[4/4] Checking folder structure...")
     folders = ["data/devices", "data/company", "src"]
     for folder in folders:
         os.makedirs(folder, exist_ok=True)
         print(f"      - {folder}/: OK")
+
 
 if __name__ == "__main__":
     print("=" * 50)

@@ -1,0 +1,28 @@
+---
+brand: PavanTech
+model: Pavan X2 Pro
+doc_type: specs_manual
+title: Pavan X2 Pro Specifications and User Manual
+---
+
+# Pavan X2 Pro - Specifications & Hardware Overview
+
+The Pavan X2 Pro is PavanTech's ultimate luxury flagship device featuring dual-cell 120W HyperCharge, wireless charging, and an LTPO 144Hz curved display.
+
+## Key Hardware Specifications
+- Display: 6.82-inch 2K QHD+ (3168 x 1440) LTPO 4.0 AMOLED, 1-144Hz variable refresh rate, 2600 nits peak outdoor brightness, Gorilla Glass Armor.
+- Processor: Octa-core PavanSilicon 900 Ultra (3nm) with Dual-Vapor Cooling and Graphene Heat Spreaders.
+- RAM & Storage: 12GB / 16GB LPDDR5X RAM with 512GB / 1TB UFS 4.0 high-speed storage.
+- Battery: 5,000 mAh Dual-Cell battery (2 x 2,500 mAh cells wired in series).
+- Wired Charging: 120W PavanTech HyperCharge. Delivers 0-100% full charge in just 19 minutes using the 120W GaN charger.
+- Wireless Charging: 50W PavanTech AirCharge wireless charging (requires proprietary Pavan AirDock). 10W Reverse Wireless Charging to power earbuds and smartwatches.
+- Water & Dust Resistance: IP68 certified (submersion up to 2 meters for 45 minutes) with reinforced acoustic mesh seals.
+- Biometrics: Ultrasonic 3D under-display fingerprint sensor (works with wet fingers) and advanced 3D Face Recognition.
+- Audio: Quad-speaker array tuned by PavanAcoustics with Spatial Audio.
+- Operating System: PavanOS 3.0 Pro with 4 years of major OS updates and 5 years of bi-monthly security updates.
+
+## Standard Hardware Reset Instructions
+If the Pavan X2 Pro is completely unresponsive:
+1. Triple-press the Power Button quickly, then immediately press and hold the Volume Up Button for 8 seconds.
+2. The device will deliver a distinct dual-haptic feedback vibration and reboot into the secure bootloader.
+3. Release the button when the PavanTech Pro crest illuminates on the display.

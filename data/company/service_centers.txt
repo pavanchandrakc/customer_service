@@ -1,0 +1,37 @@
+---
+brand: PavanTech
+model: all
+doc_type: service_centers
+title: PavanTech Authorized Service Centers & Repair Process
+---
+
+# PavanTech Authorized Service Centers & Support Logistics
+
+PavanTech operates a global network of certified walk-in service lounges and doorstep pickup logistics.
+
+## 1. Primary Walk-In Hub Locations
+
+### North America & International Flagship Hubs:
+- New York Center: 450 Broadway Ave, Suite 300, New York, NY 10013. Phone: (212) 555-0140.
+- San Francisco Center: 88 Market St, Floor 2, San Francisco, CA 94105. Phone: (415) 555-0188.
+- Chicago Hub: 210 N Michigan Ave, Chicago, IL 60601. Phone: (312) 555-0164.
+- London Center: 14 Oxford Street, London W1D 1BS, UK. Phone: +44 20 7946 0192.
+- Bengaluru Tech Hub: 100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038, India. Phone: +91 80 4567 8900.
+
+## 2. Operating Hours
+- Monday to Friday: 9:00 AM - 7:00 PM (Local Time).
+- Saturday: 10:00 AM - 5:00 PM.
+- Sunday: Closed (Emergency drop-box available at Flagship Hubs).
+
+## 3. Repair Turnaround Times
+- Quick-Fix Service (Screen & Battery Replacement): 90 minutes to 2 hours for walk-in appointments booked in advance.
+- Complex Hardware Repairs (Motherboard / Water Damage Assessment): 24 to 72 business hours.
+- Mail-in Logistics Turnaround: 5 to 7 business days door-to-door (including complimentary insured shipping).
+
+## 4. Mail-In Repair Process
+If you do not live near an authorized service center:
+1. Visit support.pavantech.com/mail-in or contact customer support via chat/call.
+2. Provide your phone model, IMEI number, and fault description.
+3. You will receive a prepaid, insured shipping label and packing box via email within 2 hours.
+4. Back up your data and remove PIN/passwords or enable Maintenance Mode (Settings > Security > Maintenance Mode) so technicians cannot access private photos or chats.
+5. Drop off the package at any authorized courier depot. You can track live repair progress via your ticket ID.

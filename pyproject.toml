@@ -1,0 +1,16 @@
+[tool.black]
+line-length = 88
+exclude = '''
+/(
+    \.git
+  | __pycache__
+  | venv
+  | \.venv
+  | chroma_db
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 88
+skip_glob = ["venv/*", ".venv/*", "chroma_db/*"]

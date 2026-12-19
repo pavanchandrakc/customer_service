@@ -1,0 +1,27 @@
+---
+brand: PavanTech
+model: Pavan X1
+doc_type: specs_manual
+title: Pavan X1 Specifications and User Manual
+---
+
+# Pavan X1 - Specifications & Hardware Overview
+
+The Pavan X1 is PavanTech's balanced mid-range device offering vibrant visuals and rapid day-to-day charging.
+
+## Key Hardware Specifications
+- Display: 6.67-inch FHD+ AMOLED display, 2400 x 1080 resolution, 90Hz adaptive refresh rate, 1000 nits peak brightness.
+- Processor: Octa-core PavanSilicon 720 (6nm).
+- RAM & Storage: 6GB / 8GB LPDDR4X RAM with 128GB UFS 2.2 internal storage.
+- Battery: 4,500 mAh single-cell Lithium-Ion battery.
+- Charging: 33W PavanTech FastCharge (11V/3A). Reaches 0-50% in 28 minutes, 0-100% in 62 minutes. Wireless charging is NOT supported on the Pavan X1.
+- Water & Dust Ingress Rating: IP54 certified. Protected against dust ingress and splashing water from any direction. Not designed for water immersion or heavy swimming.
+- Biometrics: In-display optical fingerprint scanner and 2D AI Face Unlock.
+- Audio: Dual stereo speakers with Dolby Atmos tuning. No 3.5mm headphone jack.
+- Operating System: PavanOS 2.0 with 2 years of guaranteed major OS upgrades.
+
+## Standard Hardware Reset Instructions
+If the Pavan X1 is unresponsive:
+1. Press and hold the Power Button and Volume Up Button simultaneously for 10 seconds.
+2. Continue holding until the phone vibrates and the PavanTech animated boot logo appears.
+3. Release both buttons and allow normal boot sequence to complete.

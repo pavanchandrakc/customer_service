@@ -1,0 +1,34 @@
+---
+brand: PavanTech
+model: all
+doc_type: warranty
+title: PavanTech Official Limited Warranty Policy
+---
+
+# PavanTech Official Global Warranty Policy
+
+## 1. Warranty Periods by Device Model
+PavanTech provides a manufacturer's limited warranty covering material defects and hardware failures originating from normal, intended use:
+- Pavan Lite: 12 Months (1 Year) limited hardware warranty.
+- Pavan X1: 12 Months (1 Year) limited hardware warranty.
+- Pavan X2: 12 Months (1 Year) limited hardware warranty.
+- Pavan X2 Pro: 24 Months (2 Years) PavanTech VIP Care warranty, including 1 free accidental screen replacement within the first 6 months of purchase.
+- Bundled Accessories (Charger brick, USB cable, earphones): 6 Months coverage across all models.
+
+## 2. What Is Covered
+- Defective hardware components (internal motherboard, optical/ultrasonic fingerprint scanners, cameras, vibration motors).
+- Spontaneous screen failures (vertical green/pink lines, dead pixels, digitizer failure without physical drop marks).
+- Battery degradation exceeding normal wear: A battery that retains less than 80% of its original rated capacity within the first 12 months is replaced free of charge.
+- Factory defects in microphones, earpieces, or stereo speakers.
+
+## 3. What Is Excluded (Voids Warranty)
+- Physical Damage: Cracked outer glass, bent chassis, dented frames, or impact fractures resulting from drops or excessive pressure.
+- Liquid Damage on Non-Waterproof Models: Liquid ingress into the Pavan Lite or Pavan X1 voids all warranty coverage immediately.
+- Liquid Damage Exclusions for IP68 Models (Pavan X2 & Pavan X2 Pro): Liquid damage resulting from salt water (sea/ocean), hot water, sauna steam, pool chemicals, or submersion deeper than rated limits (1.5m for X2, 2m for X2 Pro) is NOT covered.
+- Unauthorized Disassembly: Devices opened, repaired, or modified by unauthorized third-party technicians or containing non-genuine parts.
+- Software Modification: Unlocking the bootloader, flashing custom unofficial ROMs, or permanent bricking caused by root exploits.
+
+## 4. How to Claim Warranty
+1. Locate your proof of purchase (original bill, tax invoice, or verified IMEI registration).
+2. Check warranty status online via the PavanTech Portal or by dialing *#06# to get your IMEI and entering it in the Pavan Care app.
+3. Visit any Authorized PavanTech Service Center or create a Mail-in Repair ticket.

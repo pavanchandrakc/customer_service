@@ -1,0 +1,27 @@
+---
+brand: PavanTech
+model: Pavan X2
+doc_type: specs_manual
+title: Pavan X2 Specifications and User Manual
+---
+
+# Pavan X2 - Specifications & Hardware Overview
+
+The Pavan X2 is PavanTech's premium flagship smartphone engineered with flagship performance, advanced cooling, and IP68 certification.
+
+## Key Hardware Specifications
+- Display: 6.74-inch 1.5K AMOLED (2772 x 1240), 120Hz dynamic refresh rate, HDR10+, 1600 nits peak brightness.
+- Processor: Octa-core PavanSilicon 880 (4nm) with LiquidVapor Chamber cooling.
+- RAM & Storage: 8GB / 12GB LPDDR5X RAM with 256GB / 512GB UFS 3.1 storage.
+- Battery: 4,800 mAh high-density battery.
+- Charging: 67W PavanTech TurboCharge wired charging (0-100% in 38 minutes). Compatible with standard 45W USB-PD PPS chargers. Does NOT support wireless charging (reserved for X2 Pro).
+- Water & Dust Ingress Rating: IP68 certified under IEC standard 60529 (submersion up to 1.5 meters in fresh water for up to 30 minutes).
+- Biometrics: Ultra-fast in-display optical fingerprint scanner and 2D Face Unlock.
+- Connectivity: 5G Dual SIM, Wi-Fi 6E, Bluetooth 5.3, NFC with PavanPay.
+- Operating System: PavanOS 2.5 with 3 years of major OS upgrades and 4 years of security patches.
+
+## Standard Hardware Reset Instructions
+If the Pavan X2 freezes:
+1. Press and hold the Power Button and Volume Down Button simultaneously for 12 seconds.
+2. Hold through the initial screen vibration until the secondary haptic pulse triggers and the PavanTech logo appears.
+3. Release both buttons.

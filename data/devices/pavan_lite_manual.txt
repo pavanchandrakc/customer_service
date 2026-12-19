@@ -1,0 +1,27 @@
+---
+brand: PavanTech
+model: Pavan Lite
+doc_type: specs_manual
+title: Pavan Lite Specifications and User Manual
+---
+
+# Pavan Lite - Specifications & Hardware Overview
+
+The Pavan Lite is PavanTech's entry-tier smartphone designed for high endurance and essential everyday performance.
+
+## Key Hardware Specifications
+- Display: 6.5-inch IPS LCD, 1600 x 720 HD+ resolution, 60Hz refresh rate.
+- Processor: Octa-core PavanCore T600 (12nm).
+- RAM & Storage: 4GB LPDDR4X RAM with 64GB or 128GB eMMC 5.1 internal storage. Expandable up to 512GB via dedicated MicroSD card slot.
+- Battery: 5,000 mAh high-capacity Lithium-Polymer battery.
+- Charging: 18W Wired Fast Charging via standard USB Type-C 2.0 port. Note: Pavan Lite does NOT support wireless charging.
+- Water & Dust Ingress Rating: No official IP rating. The device features water-repellent P2i nano-coating for accidental light splashes only. It is NOT waterproof and cannot be submerged.
+- Biometrics: Side-mounted capacitive fingerprint sensor integrated with the power button.
+- Audio: 3.5mm headphone jack, single downward-firing mono speaker.
+- Operating System: PavanOS 1.0 (Lite Edition) built on Android.
+
+## Standard Hardware Reset Instructions
+If the device becomes frozen or unresponsive:
+1. Press and hold the Power Button and Volume Down Button simultaneously for 7 seconds.
+2. Release both buttons immediately when the PavanTech boot logo appears on the LCD screen.
+3. Allow the device 30-45 seconds to perform a clean system restart.
